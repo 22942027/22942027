@@ -1,4 +1,4 @@
-Frank， AI Product Builder & FinTech Product Manager
+Hi, this is Frank -- AI Product Builder & FinTech Product Manager 
 
 **Building practical products with AI, financial technology, and systematic product thinking.**
 
